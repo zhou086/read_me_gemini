@@ -49,21 +49,41 @@ Vous pouvez facilement ajuster certains paramètres du script sans toucher au co
 ### A. Modifier les Instructions de l'IA
 La variable `DIGEST_INSTRUCTIONS` (tout en haut du script) est le "cerveau" de l'IA. C'est ici que vous pouvez modifier le style d'écriture, les règles, le ton, etc.
 
+Bien sûr, voici cette section du `README.md` avec une mise en forme Markdown propre et claire.
+
+-----
+
 ### B. Modifier les Limites de Caractères
-Dans la classe `ValidationAndRetryService`, vous trouverez un objet `this.rules`. Vous pouvez y changer les valeurs numériques pour ajuster les limites de caractères pour chaque champ.
+
+Pour ajuster les longueurs maximales autorisées pour chaque champ (en nombre de caractères, espaces inclus), modifiez l'objet **`this.rules`** qui se trouve dans la classe `ValidationAndRetryService`.
+
 ```javascript
 // Dans la classe ValidationAndRetryService...
 this.rules = {
   'libelle_web': 80,
   'concu_pour': 160,
-  // ... etc.
+  'accroche_web': 200,
+  'avantage_description': 80,
+  'info_technique_paragraphe': 500,
 };
+```
 
-### B. Modifier les Colonnes à Ignorer
-Dans la classe `ProductData`, la méthode `getGeminiInput` contient une liste `headersToExclude`. Vous pouvez y ajouter ou retirer des noms de colonnes que vous ne voulez pas envoyer à l'IA.
+-----
+
+### C. Modifier les Colonnes à Ignorer
+
+Pour contrôler quelles colonnes de votre onglet `INPUT` sont ignorées et ne sont **pas** envoyées à l'IA, modifiez la liste **`headersToExclude`** dans la classe `ProductData`.
+
+*Assurez-vous que le nom de la colonne dans cette liste est exactement le même que dans l'en-tête de votre Google Sheet.*
+
+```javascript
 // Dans la classe ProductData...
 const headersToExclude = [
   "Super model",
   "Code model",
+  "30",
+  "50",
+  "Autres couleurs\n( Sélection multiple OK)"
   // ... etc.
 ];
+```
