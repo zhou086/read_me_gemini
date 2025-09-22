@@ -32,7 +32,7 @@ Cela va créer une copie de votre onglet `INPUT` nommée `OUTPUT_` suivie de la 
 ### Étape 3 : Lancer la Génération
 Vous avez deux options :
 * **Pour tester une seule ligne** : Sélectionnez une cellule dans la ligne que vous voulez tester (ex: A5), puis cliquez sur **🤖 > 2. Générer (ligne active)**.
-* **Pour traiter plusieurs lignes** : Sélectionnez une cellule dans la première ligne à traiter (ex: A5), puis cliquez sur **🤖 > 3. Lancer la génération de tout l'onglet...**. Le processus se lancera en arrière-plan et traitera toutes les lignes jusqu'à la fin, avec une pause de quelques secondes entre chaque ligne.
+* **Pour traiter plusieurs lignes** : Sélectionnez une cellule dans la première ligne à traiter (ex: A5), puis cliquez sur **🤖 > 3. Lancer la génération de tout l'onglet...**. Le processus se lancera en arrière-plan et traitera toutes les lignes jusqu'à la fin, avec une pause de quelques minutes entre chaque ligne.
 
 ### Étape 4 : Suivre et Arrêter le processus
 * **Suivi** : L'onglet **LOGS** est créé automatiquement. Il vous permet de suivre en direct chaque étape du processus pour chaque ligne.
