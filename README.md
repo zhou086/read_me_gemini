@@ -58,3 +58,12 @@ this.rules = {
   'concu_pour': 160,
   // ... etc.
 };
+
+### B. Modifier les Colonnes à Ignorer
+Dans la classe `ProductData`, la méthode `getGeminiInput` contient une liste `headersToExclude`. Vous pouvez y ajouter ou retirer des noms de colonnes que vous ne voulez pas envoyer à l'IA.
+// Dans la classe ProductData...
+const headersToExclude = [
+  "Super model",
+  "Code model",
+  // ... etc.
+];
